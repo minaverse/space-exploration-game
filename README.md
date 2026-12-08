@@ -6,6 +6,12 @@
 
 **Starlight Cartographer** — pilot the survey vessel *Meridian* across a living star system. Thrust with WASD or arrows — drift is real and fuel is not free — click a world to plot a course, fly close and press E to scan it. Chart all 6 sites, from the glass dunes of Aurelia to the strange signal of the Whisper, then dock at Hearthgate Station before the fuel or the mission clock runs out. The further out you fly, the richer the find — and the thinner the margin home.
 
+## Screenshots
+
+![Start](screenshots/1-start.jpg)
+![Gameplay](screenshots/2-play.jpg)
+![Ending](screenshots/3-end.jpg)
+
 ## Run it
 
 ```sh
